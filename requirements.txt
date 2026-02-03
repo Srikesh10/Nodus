@@ -1,0 +1,28 @@
+# Core Weaviate and Vector Database
+weaviate-client>=4.0.0
+sentence-transformers>=2.2.0
+
+# Google APIs for Gmail Integration
+google-auth>=2.16.0
+google-auth-oauthlib>=0.8.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.70.0
+
+# Nostr Protocol Libraries
+pynostr>=0.6.0
+
+# HTTP and Web Requests
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Data Processing
+pydantic>=2.0.0
+python-dateutil>=2.8.0
+
+# Development and Testing
+pytest>=7.0.0
+python-dotenv>=1.0.0
+
+# Optional: For enhanced functionality
+numpy>=1.24.0
+pandas>=2.0.0
